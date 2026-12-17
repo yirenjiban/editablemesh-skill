@@ -1,0 +1,16 @@
+本仓库按文件类型使用两种许可证。
+
+代码：MIT License（SPDX: MIT）
+  范围：ai3d/、scripts/、tests/、examples/、requirements.txt，以及其他未另行说明的文件。
+  可自由使用、修改和再分发，须保留版权声明和许可声明。
+  全文：LICENSES/MIT.txt
+
+文档：Creative Commons Attribution 4.0 International（SPDX: CC-BY-4.0）
+  范围：SKILL.md、README.md、docs/ 下全部文件。
+  可自由转载和改编，须署名并注明改动。
+  全文：LICENSES/CC-BY-4.0.txt，或 https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+Copyright (C) 2026 yirenjiban
+
+This repository is dual-licensed by file type: code under MIT, documentation
+(SKILL.md, README.md, docs/) under CC-BY-4.0. See the scopes above.

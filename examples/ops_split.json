@@ -1,0 +1,6 @@
+[
+  {"op":"set","name":"width","value":48},
+  {"op":"split_edge","edge":["A","B"],"name":"M","t":0.5},
+  {"op":"split_edge","edge":["D","C"],"name":"N","t":0.5},
+  {"op":"split_face","face":"front","edge":["N","M"],"name":"front_right"}
+]

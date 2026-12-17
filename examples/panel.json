@@ -1,0 +1,28 @@
+{
+  "id": "Panel",
+  "recipe": "editable_mesh",
+  "params": {
+    "controls": {"width": 40, "height": 24, "depth": 4},
+    "anchors": {
+      "A": [0, 0, 0],
+      "B": ["$width", 0, 0],
+      "C": ["$width", 0, "$height"],
+      "D": [0, 0, "$height"],
+      "E": [0, "$depth", 0],
+      "F": ["$width", "$depth", 0],
+      "G": ["$width", "$depth", "$height"],
+      "K": [0, "$depth", "$height"]
+    },
+    "faces": {
+      "front": ["A", "B", "C", "D"],
+      "back": ["E", "K", "G", "F"],
+      "bottom": ["A", "E", "F", "B"],
+      "right": ["B", "F", "G", "C"],
+      "top": ["C", "G", "K", "D"],
+      "left": ["D", "K", "E", "A"]
+    },
+    "protected": ["A", "E"],
+    "seams": [["A", "E"]],
+    "face_materials": {"front": "enamel"}
+  }
+}

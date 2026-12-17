@@ -1,0 +1,5 @@
+[
+  {"op":"merge","keep":"front","remove":"front_right"},
+  {"op":"dissolve","name":"M"},
+  {"op":"dissolve","name":"N"}
+]
